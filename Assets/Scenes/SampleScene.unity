@@ -443038,6 +443038,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   speed: 10
+  jump: 3
   moveAction:
     m_Name: Move
     m_Type: 0
@@ -443046,16 +443047,16 @@ MonoBehaviour:
     m_Processors: 
     m_Interactions: 
     m_SingletonActionBindings:
-    - m_Name: 2D Vector
-      m_Id: 3ffd3329-9084-41ea-b800-e027623cedb1
-      m_Path: 2DVector
+    - m_Name: 3D Vector
+      m_Id: fa7299fd-2ca8-4ed0-8c49-bf4166d8173d
+      m_Path: 3DVector
       m_Interactions: 
       m_Processors: 
       m_Groups: 
       m_Action: Move
       m_Flags: 4
     - m_Name: up
-      m_Id: 6db6fb19-d6d1-41fb-8ff0-93828aaa888d
+      m_Id: 00831a1f-a257-4ed3-b238-2e24fabb8b4b
       m_Path: <Keyboard>/w
       m_Interactions: 
       m_Processors: 
@@ -443063,7 +443064,7 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 8
     - m_Name: down
-      m_Id: 458aeb97-6079-47b2-b825-ad816b9d2aac
+      m_Id: 633524ff-2c3e-45cc-af87-f03deebff60c
       m_Path: <Keyboard>/s
       m_Interactions: 
       m_Processors: 
@@ -443071,7 +443072,7 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 8
     - m_Name: left
-      m_Id: f0c9662f-0889-4ff9-bca6-ab87caef35da
+      m_Id: dd291796-31ba-4957-ada5-e495782c99d2
       m_Path: <Keyboard>/a
       m_Interactions: 
       m_Processors: 
@@ -443079,13 +443080,31 @@ MonoBehaviour:
       m_Action: Move
       m_Flags: 8
     - m_Name: right
-      m_Id: 4e664f34-03f8-418a-ab56-b11828e532af
+      m_Id: 91ab29c5-cc2d-43f8-88e3-517fc6a5e7e1
       m_Path: <Keyboard>/d
       m_Interactions: 
       m_Processors: 
       m_Groups: 
       m_Action: Move
       m_Flags: 8
+    m_Flags: 0
+    m_Priority: 0
+  jumpAction:
+    m_Name: Jump
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 65413982-0b17-4385-9d47-d045ad5ef7fc
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 83e1d54a-75cd-453f-8e3f-a977b6c5d589
+      m_Path: <Keyboard>/space
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Jump
+      m_Flags: 0
     m_Flags: 0
     m_Priority: 0
 --- !u!54 &1874062967
